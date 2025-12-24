@@ -1,0 +1,382 @@
+! ===============================
+! INDEED — SALES / CLIENT / MGMT
+! ===============================
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Sales))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Sales))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Account Manager"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Account Manager"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Account Executive"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Account Executive"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Account Specialist"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Account Specialist"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Relationship Banker"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Relationship Banker"))
+
+! ===============================
+! INDEED — MARKETING
+! ===============================
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Marketing))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Marketing))
+
+! ===============================
+! INDEED — INSURANCE / LOANS
+! ===============================
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Insurance))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Insurance))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Claims))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Claims))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Underwriter))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Underwriter))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Loan Underwriter"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Loan Underwriter"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Loan Underwriting"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Loan Underwriting"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Mortgage Loan Officer"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Mortgage Loan Officer"))
+
+! ===============================
+! INDEED — HR / RECRUITING
+! ===============================
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Recruiter))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Recruiter))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Recruiting))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Recruiting))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Human Resources"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Human Resources"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(HR))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(HR))
+
+! ===============================
+! INDEED — CUSTOMER SERVICE
+! ===============================
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Customer Service"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Customer Service"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Call Center"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Call Center"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Support Specialist"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Support Specialist"))
+
+! ===============================
+! INDEED — OTHER ROLES
+! ===============================
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Accountant))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Accountant))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Listing Agent"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Listing Agent"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Store Manager"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Store Manager"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Line Cook"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Line Cook"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Engagement Office"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Engagement Office"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Engineer))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Engineer))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Engineering))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(Engineering))
+
+! ===============================
+! INDEED — BEHAVIOR ANALYSIS
+! ===============================
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Behavior Analyst"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Behavior Analyst"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Behavioral Analyst"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Behavioral Analyst"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Board Certified Behavior Analyst"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Board Certified Behavior Analyst"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(BCBA))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text(BCBA))
+
+! ===============================
+! INDEED — SENIOR / SR
+! ===============================
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Senior"))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Senior"))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Senior "))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Senior "))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Sr "))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Sr "))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Sr."))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("Sr."))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("SR "))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("SR "))
+
+indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("SR."))
+www.indeed.com##.job_seen_beacon:has(h2.jobTitle:has-text("SR."))
+
+! ===============================
+! LINKEDIN — SALES / CLIENT / MGMT
+! ===============================
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Sales))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Sales))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Account Manager"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Account Manager"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Account Executive"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Account Executive"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Account Specialist"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Account Specialist"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Relationship Banker"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Relationship Banker"))
+
+! Fallbacks (if LinkedIn changes title class)
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Account Manager"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Account Manager"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Account Executive"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Account Executive"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Account Specialist"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Account Specialist"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Relationship Banker"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Relationship Banker"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Sales))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Sales))
+
+! ===============================
+! LINKEDIN — MARKETING
+! ===============================
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Marketing))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Marketing))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Marketing))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Marketing))
+
+! ===============================
+! LINKEDIN — INSURANCE / LOANS
+! ===============================
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Insurance))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Insurance))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Claims))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Claims))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Underwriter))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Underwriter))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Loan Underwriter"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Loan Underwriter"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Loan Underwriting"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Loan Underwriting"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Mortgage Loan Officer"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Mortgage Loan Officer"))
+
+! Fallbacks
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Insurance))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Insurance))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Claims))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Claims))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Underwriter))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Underwriter))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Loan Underwriter"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Loan Underwriter"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Loan Underwriting"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Loan Underwriting"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Mortgage Loan Officer"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Mortgage Loan Officer"))
+
+! ===============================
+! LINKEDIN — HR / RECRUITING
+! ===============================
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Recruiter))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Recruiter))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Recruiting))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Recruiting))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Human Resources"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Human Resources"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(HR))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(HR))
+
+! Fallbacks
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Recruiter))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Recruiter))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Recruiting))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Recruiting))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Human Resources"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Human Resources"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text(HR))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text(HR))
+
+! ===============================
+! LINKEDIN — CUSTOMER SERVICE
+! ===============================
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Customer Service"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Customer Service"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Call Center"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Call Center"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Support Specialist"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Support Specialist"))
+
+! Fallbacks
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Customer Service"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Customer Service"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Call Center"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Call Center"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Support Specialist"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Support Specialist"))
+
+! ===============================
+! LINKEDIN — OTHER ROLES
+! ===============================
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Accountant))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Accountant))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Listing Agent"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Listing Agent"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Store Manager"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Store Manager"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Line Cook"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Line Cook"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Engagement Office"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Engagement Office"))
+
+! Fallbacks
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Accountant))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Accountant))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Listing Agent"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Listing Agent"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Store Manager"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Store Manager"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Line Cook"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Line Cook"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Engagement Office"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Engagement Office"))
+
+! ===============================
+! LINKEDIN — BEHAVIOR ANALYSIS
+! ===============================
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Behavior Analyst"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Behavior Analyst"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Behavioral Analyst"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Behavioral Analyst"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Board Certified Behavior Analyst"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Board Certified Behavior Analyst"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(BCBA))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(BCBA))
+
+! Fallbacks
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Behavior Analyst"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Behavior Analyst"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Behavioral Analyst"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Behavioral Analyst"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Board Certified Behavior Analyst"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Board Certified Behavior Analyst"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text(BCBA))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text(BCBA))
+
+! ===============================
+! LINKEDIN — SENIOR / SR
+! ===============================
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Senior"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Senior"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Senior "))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Senior "))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Sr "))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Sr "))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Sr."))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("Sr."))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("SR "))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("SR "))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("SR."))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text("SR."))
+
+! Fallbacks
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Senior"))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Senior"))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Senior "))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Senior "))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Sr "))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Sr "))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Sr."))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("Sr."))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("SR "))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("SR "))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text("SR."))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text("SR."))
+
+! ===============================
+! LINKEDIN — ENGINEER / ENGINEERING
+! ===============================
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Engineer))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Engineer))
+
+linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Engineering))
+www.linkedin.com##li.jobs-search-results__list-item:has(a.job-card-list__title:has-text(Engineering))
+
+! Fallbacks
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Engineer))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Engineer))
+
+linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Engineering))
+www.linkedin.com##li.jobs-search-results__list-item:has(a:has-text(Engineering))
